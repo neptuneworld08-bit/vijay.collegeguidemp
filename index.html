@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vijay College Guide MP (विजय कॉलेज गाइड एमपी) - BA, BSc, BCom PDF Notes & PYQs</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins & Noto Sans Devanagari -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+            background-color: #f8fafc;
+        }
+        .winners-hero-bg {
+            background: linear-gradient(135deg, #091326 0%, #0f2557 55%, #173478 100%);
+        }
+        .orange-gradient {
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+        }
+        .card-hover {
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.08);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- Top Saffron Announcement Strip -->
+    <div class="bg-orange-500 text-white text-xs sm:text-sm font-semibold py-2 px-4 text-center shadow-sm">
+        🔥 MP की सभी यूनिवर्सिटी (DAVV, BU, RDVV, Jiwaji, Vikram, APSU) के लिए 100% Exam-Oriented PDF Notes & PYQs!
+    </div>
+
+    <!-- Main Navigation Header (WiNNERS Style) -->
+    <header class="bg-slate-950 text-white sticky top-0 z-40 shadow-xl border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Brand Logo & Name -->
+            <div class="flex items-center gap-3 cursor-pointer" onclick="resetFilters()">
+                <div class="w-11 h-11 rounded-xl orange-gradient flex items-center justify-center text-white font-extrabold text-xl shadow-lg border border-orange-300/30">
+                    <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 id="navBrandName" class="text-lg sm:text-xl font-extrabold tracking-tight text-white leading-none">
+                        Vijay College <span class="text-orange-400">Guide MP</span>
+                    </h1>
+                    <p id="navBrandTagline" class="text-[11px] sm:text-xs text-slate-300 mt-1">विजय कॉलेज गाइड एमपी • BA • BSc • BCom • PYQs</p>
+                </div>
+            </div>
+
+            <!-- Quick Nav Links (Desktop) -->
+            <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-200">
+                <button onclick="setCategory('All')" class="hover:text-orange-400 transition">Home</button>
+                <button onclick="setCategory('BA')" class="hover:text-orange-400 transition">BA Notes</button>
+                <button onclick="setCategory('BSc')" class="hover:text-orange-400 transition">BSc Notes</button>
+                <button onclick="setCategory('BCom')" class="hover:text-orange-400 transition">BCom Notes</button>
+                <button onclick="setCategory('Previous Year Papers')" class="hover:text-orange-400 transition">PYQ Papers</button>
+                <button onclick="openSampleModal(products[0]?.id)" class="text-amber-300 hover:text-amber-200 font-semibold flex items-center gap-1">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Free Demo
+                </button>
+            </nav>
+
+            <!-- Action Buttons (WhatsApp Help + Admin Panel) -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <button onclick="openDirectWhatsAppHelp()" class="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-xl shadow transition">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">WhatsApp Help</span>
+                    <span class="sm:hidden">Help</span>
+                </button>
+                <button onclick="openAdminModal()" class="flex items-center gap-1.5 bg-orange-500 hover:bg-orange-400 text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-xl shadow transition">
+                    <i data-lucide="settings" class="w-4 h-4"></i>
+                    <span>Admin Panel</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section: Signature Coaching Split Layout (Text Left + Educator Photo Right) -->
+    <section class="winners-hero-bg text-white py-10 sm:py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden border-b-4 border-orange-500">
+        <!-- Decorative Background Glow -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-orange-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center relative z-10">
+            
+            <!-- Left Side (7 cols): Bold Coaching Headline & Trust Badges -->
+            <div class="lg:col-span-7 space-y-5">
+                <div class="inline-flex items-center gap-2 bg-orange-500/20 border border-orange-400/40 rounded-full px-4 py-1.5 text-xs sm:text-sm text-orange-300 font-bold">
+                    <i data-lucide="flame" class="w-4 h-4 text-orange-400"></i>
+                    <span>Vijay College Guide MP (विजय कॉलेज गाइड एमपी) • NEP 2020</span>
+                </div>
+
+                <h2 class="text-2xl sm:text-4xl lg:text-[42px] font-extrabold leading-tight tracking-tight">
+                    MP के सभी कॉलेजों के लिए <span class="text-orange-400">Exam-Oriented</span> PDF Notes & Previous Year Papers
+                </h2>
+
+                <p class="text-slate-200 text-sm sm:text-base max-w-2xl leading-relaxed">
+                    BA, BSc और BCom के हर विषय के <strong>Most Important Topics, Scoring Keywords</strong> और पिछले 5 वर्षों के <strong>Repeated Exam Questions</strong> का संपूर्ण संग्रह। कम समय में सटीक तैयारी करें और कॉलेज परीक्षा में टॉप करें!
+                </p>
+
+                <!-- Key Feature Badges -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 pt-1 max-w-2xl">
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl px-3 py-2.5 flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-orange-400 shrink-0"></i>
+                        <span>80%+ Direct Questions</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl px-3 py-2.5 flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                        <i data-lucide="languages" class="w-4 h-4 text-orange-400 shrink-0"></i>
+                        <span>Hindi + English Mix</span>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl px-3 py-2.5 flex items-center gap-2 text-xs sm:text-sm font-semibold col-span-2 sm:col-span-1">
+                        <i data-lucide="send" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+                        <span>Instant WhatsApp PDF</span>
+                    </div>
+                </div>
+
+                <!-- Primary CTA Buttons -->
+                <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                    <a href="#courses-section" class="orange-gradient hover:opacity-95 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-orange-500/25 flex items-center gap-2 transition text-sm sm:text-base">
+                        <i data-lucide="book-open-check" class="w-5 h-5"></i>
+                        <span>Explore All PDFs & Courses</span>
+                    </a>
+                    <button onclick="openSampleModal(products[0]?.id)" class="bg-white text-slate-900 hover:bg-slate-100 font-bold px-6 py-3.5 rounded-xl shadow flex items-center gap-2 transition text-sm sm:text-base">
+                        <i data-lucide="eye" class="w-5 h-5 text-orange-600"></i>
+                        <span>Free Sample देखें</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Side (5 cols): Educator / Founder Profile Card (Like Aditya Patel Sir Hero Section) -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="w-full max-w-sm bg-gradient-to-b from-slate-800/90 to-slate-900 border-2 border-orange-400/50 rounded-3xl p-5 shadow-2xl relative">
+                    <!-- Top Floating Badge -->
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-orange-500 text-white text-xs font-extrabold px-4 py-1 rounded-full shadow-md whitespace-nowrap uppercase tracking-wider">
+                        ★ Vijay College Guide MP ★
+                    </div>
+
+                    <!-- Portrait Frame -->
+                    <div class="mt-3 relative rounded-2xl overflow-hidden bg-gradient-to-tr from-blue-950 via-slate-800 to-orange-950 border border-slate-700 aspect-[4/4] flex items-center justify-center">
+                        <img 
+                            id="heroEducatorImg" 
+                            src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" 
+                            alt="Vijay Sir - Vijay College Guide MP" 
+                            class="w-full h-full object-cover object-top"
+                            onerror="this.src='https://placehold.co/400x400/1e293b/f97316?text=Vijay+Sir'"
+                        >
+                        <!-- Bottom Gradient Overlay inside photo -->
+                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-transparent p-4 text-center">
+                            <span class="inline-block bg-orange-500 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-md mb-1">
+                                FOUNDER & MENTOR
+                            </span>
+                            <h3 id="heroEducatorName" class="text-lg sm:text-xl font-extrabold text-white leading-tight">
+                                Vijay Sir (विजय सर)
+                            </h3>
+                            <p id="heroEducatorBio" class="text-xs text-slate-300 mt-0.5">
+                                MP College Exam Expert • 50,000+ Students Guided
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Quick Stat Strip inside Card -->
+                    <div class="grid grid-cols-3 gap-2 mt-4 pt-3 border-t border-slate-700/80 text-center">
+                        <div>
+                            <div class="text-base sm:text-lg font-extrabold text-orange-400">25K+</div>
+                            <div class="text-[11px] text-slate-300">PDFs Delivered</div>
+                        </div>
+                        <div class="border-x border-slate-700/80">
+                            <div class="text-base sm:text-lg font-extrabold text-emerald-400">100%</div>
+                            <div class="text-[11px] text-slate-300">MP Syllabus</div>
+                        </div>
+                        <div>
+                            <div class="text-base sm:text-lg font-extrabold text-amber-400">4.9★</div>
+                            <div class="text-[11px] text-slate-300">Student Rating</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Trust & University Coverage Bar -->
+    <section class="bg-white border-b border-slate-200 py-4 px-4 shadow-sm">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-semibold text-slate-600">
+            <span class="text-slate-900 font-bold flex items-center gap-1.5">
+                <i data-lucide="landmark" class="w-4 h-4 text-orange-500"></i>
+                Covered Universities:
+            </span>
+            <span class="bg-slate-100 px-3 py-1 rounded-full">DAVV Indore</span>
+            <span class="bg-slate-100 px-3 py-1 rounded-full">BU Bhopal</span>
+            <span class="bg-slate-100 px-3 py-1 rounded-full">RDVV Jabalpur</span>
+            <span class="bg-slate-100 px-3 py-1 rounded-full">Jiwaji Gwalior</span>
+            <span class="bg-slate-100 px-3 py-1 rounded-full">Vikram Ujjain</span>
+            <span class="bg-slate-100 px-3 py-1 rounded-full">MCBU Chhatarpur</span>
+            <span class="bg-slate-100 px-3 py-1 rounded-full">APSU Rewa</span>
+        </div>
+    </section>
+
+    <!-- Main Courses & PDF Store Section -->
+    <main id="courses-section" class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-10 flex-grow">
+        
+        <!-- Section Title + Search & Filter Controls -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-orange-600 bg-orange-100 px-3 py-1 rounded-full">
+                    Vijay College Guide MP • Exam Store
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                    Popular PDF Courses & Exam Bundles
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">
+                    अपना कोर्स चुनें, <strong>Free Sample</strong> देखें और QR Code से पेमेंट करके सीधे WhatsApp पर PDF प्राप्त करें।
+                </p>
+            </div>
+
+            <!-- Search Box -->
+            <div class="relative w-full md:w-80">
+                <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    oninput="renderProducts()" 
+                    placeholder="Subject, Year या Keyword खोजें..." 
+                    class="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 shadow-sm"
+                >
+            </div>
+        </div>
+
+        <!-- Category Tabs (WiNNERS Batch Filter Style) -->
+        <div id="categoryTabs" class="flex flex-wrap items-center gap-2 sm:gap-3 mb-8">
+            <button onclick="setCategory('All')" data-cat="All" class="cat-btn active-cat px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm bg-slate-900 text-white">
+                All Courses & PDFs
+            </button>
+            <button onclick="setCategory('BA')" data-cat="BA" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-700 border border-slate-200 hover:border-orange-400">
+                BA (1st, 2nd, 3rd Year)
+            </button>
+            <button onclick="setCategory('BSc')" data-cat="BSc" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-700 border border-slate-200 hover:border-orange-400">
+                BSc (Maths / Bio)
+            </button>
+            <button onclick="setCategory('BCom')" data-cat="BCom" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-700 border border-slate-200 hover:border-orange-400">
+                BCom (All Subjects)
+            </button>
+            <button onclick="setCategory('Previous Year Papers')" data-cat="Previous Year Papers" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-700 border border-slate-200 hover:border-orange-400">
+                Previous Year Papers (PYQs)
+            </button>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div id="productsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Dynamically injected via JS -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="hidden text-center py-16 bg-white rounded-2xl border border-slate-200 shadow-sm">
+            <i data-lucide="folder-search" class="w-12 h-12 text-slate-400 mx-auto mb-3"></i>
+            <h3 class="text-lg font-bold text-slate-800">कोई PDF नोट्स नहीं मिले</h3>
+            <p class="text-sm text-slate-500 mt-1">कृपया दूसरा कीवर्ड लिखें या फ़िल्टर रीसेट करें।</p>
+            <button onclick="resetFilters()" class="mt-4 bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold px-5 py-2.5 rounded-xl transition">
+                सभी PDF दिखाएं
+            </button>
+        </div>
+
+        <!-- How It Works Section (3-Step QR + WhatsApp Flow) -->
+        <section class="mt-16 bg-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl border border-slate-800">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-xs font-bold uppercase tracking-wider text-orange-400">Easy & Direct Process</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold mt-1">PDF कैसे खरीदें और प्राप्त करें?</h3>
+                <p class="text-slate-300 text-sm mt-2">बिना किसी झंझट के सीधे PhonePe, Google Pay या Paytm QR Code से पेमेंट करें।</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5">
+                    <div class="w-10 h-10 rounded-xl bg-orange-500 text-white font-extrabold flex items-center justify-center text-lg mb-3">1</div>
+                    <h4 class="font-bold text-lg text-white">अपना कोर्स / PDF चुनें</h4>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
+                        अपने BA, BSc, BCom या PYQ पैक पर <strong>"Buy Now (QR)"</strong> बटन दबाएं। आप पहले <strong>Free Sample</strong> भी देख सकते हैं।
+                    </p>
+                </div>
+                <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5">
+                    <div class="w-10 h-10 rounded-xl bg-orange-500 text-white font-extrabold flex items-center justify-center text-lg mb-3">2</div>
+                    <h4 class="font-bold text-lg text-white">QR Code स्कैन करके पेमेंट करें</h4>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
+                        स्क्रीन पर दिख रहे <strong>QR Code</strong> या <strong>UPI ID</strong> पर PhonePe / GPay / Paytm से पेमेंट करें और स्क्रीनशॉट ले लें।
+                    </p>
+                </div>
+                <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500 text-white font-extrabold flex items-center justify-center text-lg mb-3">3</div>
+                    <h4 class="font-bold text-lg text-white">WhatsApp पर तुरंत PDF पाएं</h4>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
+                        <strong>"WhatsApp पर स्क्रीनशॉट भेजें"</strong> बटन दबाएं। पेमेंट कन्फ़र्म होते ही आपको WhatsApp पर पूरी PDF फ़ाइल भेज दी जाएगी।
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-300 border-t border-slate-800 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-lg orange-gradient flex items-center justify-center text-white font-bold">
+                        <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                    </div>
+                    <span id="footerBrandName" class="text-lg font-extrabold text-white">Vijay College Guide MP</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-400 mt-3 leading-relaxed">
+                    <strong>विजय कॉलेज गाइड एमपी (Vijay College Guide MP)</strong> — मध्य प्रदेश के सभी विश्वविद्यालयों (BA, BSc, BCom) के छात्रों के लिए परीक्षा-उपयोगी इंपॉर्टेंट टॉपिक्स, कीवर्ड्स और प्रीवियस ईयर पेपर का भरोसेमंद डिजिटल प्लेटफ़ॉर्म।
+                </p>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Quick Categories</h4>
+                <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+                    <li><button onclick="setCategory('BA')" class="hover:text-orange-400 transition">• BA All Year Important Notes</button></li>
+                    <li><button onclick="setCategory('BSc')" class="hover:text-orange-400 transition">• BSc Physics, Chemistry, Maths & Bio</button></li>
+                    <li><button onclick="setCategory('BCom')" class="hover:text-orange-400 transition">• BCom Accounting, Management & Economics</button></li>
+                    <li><button onclick="setCategory('Previous Year Papers')" class="hover:text-orange-400 transition">• MP Universities Previous Year Papers</button></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Student Support & Help</h4>
+                <p class="text-xs sm:text-sm text-slate-400 mb-3">
+                    पेमेंट या PDF से जुड़ी किसी भी सहायता के लिए सीधे हमारे WhatsApp नंबर पर संपर्क करें:
+                </p>
+                <button onclick="openDirectWhatsAppHelp()" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl transition">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span id="footerWhatsappDisplay">WhatsApp: +91 9876543210</span>
+                </button>
+            </div>
+        </div>
+        <div class="border-t border-slate-900 py-4 px-4 text-center text-xs text-slate-500">
+            © 2026 <span id="copyrightBrand">Vijay College Guide MP (विजय कॉलेज गाइड एमपी)</span>. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL 1: QR CODE + UPI + WHATSAPP PAYMENT MODAL ==================== -->
+    <div id="paymentModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden my-auto animate-fadeIn">
+            <!-- Modal Header -->
+            <div class="winners-hero-bg text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="qr-code" class="w-5 h-5 text-orange-400"></i>
+                    <div>
+                        <h3 class="font-extrabold text-base leading-tight">Direct UPI / QR Payment</h3>
+                        <p class="text-[11px] text-slate-300">Vijay College Guide MP • Safe & Instant</p>
+                    </div>
+                </div>
+                <button onclick="closePaymentModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white transition">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-5 space-y-4">
+                <!-- Selected Course Info -->
+                <div class="bg-orange-50 border border-orange-200 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                    <div>
+                        <span id="payCourseBadge" class="text-[10px] font-extrabold uppercase bg-orange-500 text-white px-2 py-0.5 rounded">BA</span>
+                        <h4 id="payCourseTitle" class="font-bold text-sm text-slate-900 mt-1">Course Title</h4>
+                        <p id="payCourseSubtitle" class="text-xs text-slate-600">MP Universities Important PDF</p>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="text-[11px] text-slate-500 block">Payable Amount</span>
+                        <span id="payCoursePrice" class="text-2xl font-extrabold text-orange-600">₹99</span>
+                    </div>
+                </div>
+
+                <!-- QR Code Display Box -->
+                <div class="bg-slate-50 border-2 border-dashed border-slate-300 rounded-2xl p-4 text-center">
+                    <p class="text-xs font-bold text-slate-700 mb-2">
+                        PhonePe / Google Pay / Paytm से QR स्कैन करें:
+                    </p>
+                    <div class="w-48 h-48 mx-auto bg-white p-2.5 rounded-2xl shadow-md border border-slate-200 flex items-center justify-center">
+                        <img 
+                            id="paymentQrImage" 
+                            src="" 
+                            alt="UPI QR Code" 
+                            class="w-full h-full object-contain rounded-lg"
+                        >
+                    </div>
+                    <p id="payeeDisplayName" class="text-xs font-extrabold text-slate-900 mt-2.5">
+                        Pay To: Vijay College Guide MP
+                    </p>
+
+                    <!-- Copyable UPI ID Box -->
+                    <div class="mt-2.5 flex items-center justify-between bg-white border border-slate-300 rounded-xl px-3 py-2">
+                        <div class="text-left overflow-hidden">
+                            <span class="text-[10px] text-slate-400 block leading-none">UPI ID</span>
+                            <span id="displayUpiId" class="text-xs sm:text-sm font-bold text-slate-800 truncate block">vijaycollegeguide@upi</span>
+                        </div>
+                        <button onclick="copyUpiId()" class="ml-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 shrink-0 transition">
+                            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                            <span id="copyBtnText">Copy</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step Instruction -->
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-900 flex items-start gap-2">
+                    <i data-lucide="info" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+                    <span>
+                        पेमेंट करने के बाद नीचे दिए गए <strong>हरे बटन</strong> को दबाएं और WhatsApp पर पेमेंट का <strong>स्क्रीनशॉट</strong> भेज दें। आपको तुरंत PDF मिल जाएगी।
+                    </span>
+                </div>
+
+                <!-- WhatsApp Screenshot Send CTA -->
+                <button onclick="sendPaymentScreenshotOnWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-3.5 px-4 rounded-xl shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2 transition text-sm sm:text-base">
+                    <i data-lucide="send" class="w-5 h-5"></i>
+                    <span>WhatsApp पर स्क्रीनशॉट भेजें & PDF पाएं</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 2: FREE SAMPLE PREVIEW MODAL ==================== -->
+    <div id="sampleModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden my-auto">
+            <div class="bg-slate-900 text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="file-text" class="w-5 h-5 text-orange-400"></i>
+                    <div>
+                        <h3 id="sampleModalTitle" class="font-bold text-base">Free PDF Sample Preview</h3>
+                        <p class="text-[11px] text-slate-300">Vijay College Guide MP • Exam-Oriented Format</p>
+                    </div>
+                </div>
+                <button onclick="closeSampleModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white transition">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-4 max-h-[75vh] overflow-y-auto">
+                <!-- Watermarked Sample Page Box -->
+                <div class="border-2 border-slate-200 rounded-2xl p-5 bg-slate-50 relative overflow-hidden">
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-300">
+                        <span class="text-xs font-extrabold text-orange-600 uppercase">★ Vijay College Guide MP (Sample Page) ★</span>
+                        <span id="sampleTagBadge" class="text-xs font-bold bg-slate-900 text-white px-2.5 py-0.5 rounded-md">NEP 2020</span>
+                    </div>
+
+                    <div id="sampleContentArea" class="mt-4 space-y-3 text-sm text-slate-800 leading-relaxed">
+                        <!-- Sample content injected dynamically -->
+                    </div>
+
+                    <!-- Blurred Lock Teaser -->
+                    <div class="mt-5 pt-4 border-t border-dashed border-slate-300 text-center bg-white/80 rounded-xl p-4">
+                        <p class="text-xs font-bold text-slate-700">
+                            🔒 बाकी के सभी Important Questions, Diagrams और 5 साल के Solved PYQs पूरी PDF में उपलब्ध हैं।
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2">
+                    <div>
+                        <span class="text-xs text-slate-500 block">Complete PDF Price:</span>
+                        <span id="samplePriceDisplay" class="text-xl font-extrabold text-slate-900">₹99</span>
+                    </div>
+                    <button id="sampleBuyBtn" class="w-full sm:w-auto orange-gradient hover:opacity-95 text-white font-bold px-6 py-3 rounded-xl shadow flex items-center justify-center gap-2 transition">
+                        <i data-lucide="qr-code" class="w-4 h-4"></i>
+                        <span>Buy Full PDF Now (QR)</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 3: ADMIN PANEL (CUSTOMIZE BRAND, PHOTO, QR, WHATSAPP & ADD PDF) ==================== -->
+    <div id="adminModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden my-auto">
+            <div class="winners-hero-bg text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="sliders" class="w-5 h-5 text-orange-400"></i>
+                    <div>
+                        <h3 class="font-extrabold text-base sm:text-lg">Admin Panel - Vijay College Guide MP</h3>
+                        <p class="text-xs text-slate-300">अपनी फोटो, QR Code, WhatsApp नंबर और नई PDF यहाँ से सेट करें</p>
+                    </div>
+                </div>
+                <button onclick="closeAdminModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white transition">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-6 max-h-[80vh] overflow-y-auto">
+                
+                <!-- Section 1: Store & Payment Settings -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-4">
+                    <h4 class="font-extrabold text-sm text-slate-900 flex items-center gap-2 border-b border-slate-200 pb-2">
+                        <i data-lucide="store" class="w-4 h-4 text-orange-500"></i>
+                        <span>1. Store, Educator Photo & QR Payment Settings</span>
+                    </h4>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Website / Brand Name</label>
+                            <input type="text" id="adminBrandName" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Educator / Founder Name</label>
+                            <input type="text" id="adminEducatorName" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Educator Tagline / Bio</label>
+                            <input type="text" id="adminEducatorBio" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">WhatsApp Number (91 के साथ लिखें)</label>
+                            <input type="text" id="adminWhatsapp" placeholder="919876543210" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">आपकी UPI ID (PhonePe / GPay / Paytm)</label>
+                            <input type="text" id="adminUpiId" placeholder="yourname@okaxis" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm">
+                        </div>
+                    </div>
+
+                    <!-- Photo & QR Upload Inputs -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+                        <div class="bg-white p-3 rounded-xl border border-slate-200">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">आपकी फोटो अपलोड करें (Hero Section)</label>
+                            <input type="file" accept="image/*" onchange="handleImageUpload(event, 'educator')" class="text-xs w-full text-slate-600">
+                            <p class="text-[10px] text-slate-400 mt-1">अपनी पासपोर्ट या कोचिंग वाली फोटो चुनें</p>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl border border-slate-200">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">PhonePe/GPay QR Code फोटो अपलोड करें</label>
+                            <input type="file" accept="image/*" onchange="handleImageUpload(event, 'qr')" class="text-xs w-full text-slate-600">
+                            <p class="text-[10px] text-slate-400 mt-1">खाली छोड़ने पर UPI ID से ऑटो QR बनेगा</p>
+                        </div>
+                    </div>
+
+                    <button onclick="saveAdminSettings()" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-2.5 rounded-xl text-sm transition flex items-center justify-center gap-2">
+                        <i data-lucide="save" class="w-4 h-4 text-orange-400"></i>
+                        <span>Save Settings (सेटिंग्स सेव करें)</span>
+                    </button>
+                </div>
+
+                <!-- Section 2: Add New PDF Course -->
+                <div class="bg-orange-50/60 border border-orange-200 rounded-2xl p-4 space-y-3.5">
+                    <h4 class="font-extrabold text-sm text-slate-900 flex items-center gap-2 border-b border-orange-200 pb-2">
+                        <i data-lucide="plus-circle" class="w-4 h-4 text-orange-600"></i>
+                        <span>2. नया PDF कोर्स / नोट्स जोड़ें</span>
+                    </h4>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">PDF / Course Title</label>
+                            <input type="text" id="newPdfTitle" placeholder="उदा. BA 2nd Year History Important Notes + PYQ" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Category</label>
+                            <select id="newPdfCategory" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm bg-white">
+                                <option value="BA">BA</option>
+                                <option value="BSc">BSc</option>
+                                <option value="BCom">BCom</option>
+                                <option value="Previous Year Papers">Previous Year Papers</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Price (₹ में)</label>
+                            <input type="number" id="newPdfPrice" placeholder="99" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm bg-white">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Important Topics / Keywords (कॉमा लगाकर लिखें)</label>
+                            <input type="text" id="newPdfTopics" placeholder="Unit 1-5 Notes, Repeated Questions, MP Universities" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm bg-white">
+                        </div>
+                    </div>
+
+                    <button onclick="addNewProduct()" class="w-full orange-gradient hover:opacity-95 text-white font-bold py-2.5 rounded-xl text-sm transition flex items-center justify-center gap-2">
+                        <i data-lucide="file-plus" class="w-4 h-4"></i>
+                        <span>Add PDF to Store</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification (No alert() used) -->
+    <div id="toastNotification" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white px-4 py-3 rounded-xl shadow-2xl border border-slate-700 flex items-center gap-2.5 text-sm font-semibold">
+        <i data-lucide="check-circle" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+        <span id="toastMessage">Saved successfully!</span>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Default Store Settings
+        const defaultSettings = {
+            brandName: "Vijay College Guide MP",
+            educatorName: "Vijay Sir (विजय सर)",
+            educatorBio: "MP College Exam Expert • 50,000+ Students Guided",
+            whatsappNumber: "919876543210",
+            upiId: "vijaycollegeguide@upi",
+            educatorImg: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80",
+            customQrImg: ""
+        };
+
+        // Default MP College PDF Courses (BA, BSc, BCom, PYQs)
+        const defaultProducts = [
+            {
+                id: 1,
+                title: "BA 1st, 2nd & 3rd Year All Subjects Super Notes",
+                category: "BA",
+                price: 99,
+                originalPrice: 249,
+                badge: "BESTSELLER",
+                university: "DAVV • BU • RDVV • Jiwaji • Vikram",
+                pages: "145 Pages PDF",
+                topics: ["History, Political Science, Sociology & Hindi", "Unit 1-5 Exam Keywords", "80%+ Direct Questions"],
+                sampleHtml: `
+                    <h4 class="font-bold text-base text-slate-900">📌 BA Important Exam Question & Answer Key:</h4>
+                    <p><strong>Q.1 भारतीय संविधान की प्रमुख विशेषताओं का वर्णन कीजिए। (Repeated 5 Times)</strong></p>
+                    <p class="text-slate-700"><strong>Scoring Keywords:</strong> विश्व का सबसे लंबा लिखित संविधान, संसदीय शासन प्रणाली, मौलिक अधिकार (भाग-3), राज्य के नीति निदेशक तत्व (भाग-4), स्वतंत्र न्यायपालिका।</p>
+                    <p class="text-xs text-emerald-700 font-semibold">✔ परीक्षा में उत्तर लिखने का सटीक फ्लोचार्ट और हेडिंग्स इस PDF में दिए गए हैं।</p>
+                `
+            },
+            {
+                id: 2,
+                title: "BSc Maths & Bio (Physics, Chemistry, Botany, Zoology)",
+                category: "BSc",
+                price: 119,
+                originalPrice: 299,
+                badge: "NEW SYLLABUS",
+                university: "All MP Universities (NEP 2020)",
+                pages: "160 Pages PDF",
+                topics: ["Derivations & Important Reactions", "Diagram-Based Short Notes", "Last 5 Years PYQ Solutions"],
+                sampleHtml: `
+                    <h4 class="font-bold text-base text-slate-900">📌 BSc Exam Important Derivation & Concept:</h4>
+                    <p><strong>Q.1 गॉस की प्रमेय (Gauss's Theorem) लिखिए एवं सिद्ध कीजिए।</strong></p>
+                    <p class="text-slate-700"><strong>Key Formula:</strong> Φ = ∮ E · dA = q / ε₀ — बंद पृष्ठ से गुजरने वाला कुल विद्युत फ्लक्स उसमें उपस्थित कुल आवेश का 1/ε₀ गुना होता है।</p>
+                    <p class="text-xs text-emerald-700 font-semibold">✔ सभी मुख्य Derivations और Organic Chemistry की Name Reactions एक साथ।</p>
+                `
+            },
+            {
+                id: 3,
+                title: "BCom Complete Exam Booster (Accounts, Law & Management)",
+                category: "BCom",
+                price: 99,
+                originalPrice: 249,
+                badge: "EXAM SPECIAL",
+                university: "DAVV • BU • RDVV • Jiwaji • APSU",
+                pages: "130 Pages PDF",
+                topics: ["Financial & Corporate Accounting", "Business Law & Economics", "Numerical + Theory Guide"],
+                sampleHtml: `
+                    <h4 class="font-bold text-base text-slate-900">📌 BCom Scoring Theory + Numerical Format:</h4>
+                    <p><strong>Q.1 प्रबंध (Management) की प्रकृति एवं महत्व को समझाइए।</strong></p>
+                    <p class="text-slate-700"><strong>Exam Keywords:</strong> नियोजन (Planning), संगठन (Organising), निर्देशन (Directing), नियंत्रण (Controlling), संसाधनों का अनुकूलतम उपयोग।</p>
+                    <p class="text-xs text-emerald-700 font-semibold">✔ परीक्षा में पूरे अंक लाने के लिए Solved Numericals और Case Studies शामिल।</p>
+                `
+            },
+            {
+                id: 4,
+                title: "MP All Universities Previous Year Papers (2021–2025 Solved)",
+                category: "Previous Year Papers",
+                price: 79,
+                originalPrice: 199,
+                badge: "MOST REPEATED",
+                university: "BA • BSc • BCom Combined PYQs",
+                pages: "180 Pages PDF",
+                topics: ["Last 5 Years Original Papers", "Most Repeated Questions Tag", "Important Short & Long Answers"],
+                sampleHtml: `
+                    <h4 class="font-bold text-base text-slate-900">📌 Previous Year Paper Analysis (MP Colleges):</h4>
+                    <p><strong>हर साल पूछे जाने वाले प्रश्न (High Probability):</strong></p>
+                    <ul class="list-disc pl-5 text-slate-700 space-y-1">
+                        <li>प्रश्नों के सामने <strong>[2022, 2023, 2024 Repeated]</strong> टैग दिया गया है।</li>
+                        <li>कम समय में पास होने और 75%+ स्कोर करने के लिए सबसे सटीक गाइड।</li>
+                    </ul>
+                `
+            },
+            {
+                id: 5,
+                title: "Foundation Course (Hindi, English, Yoga & Digital Awareness)",
+                category: "BA",
+                price: 69,
+                originalPrice: 149,
+                badge: "OMR SPECIAL",
+                university: "Common for BA, BSc & BCom",
+                pages: "110 Pages PDF",
+                topics: ["500+ Objective MCQs with Answers", "OMR Exam Pattern Based", "Quick Revision One-Liners"],
+                sampleHtml: `
+                    <h4 class="font-bold text-base text-slate-900">📌 Foundation Course OMR Objective Sample:</h4>
+                    <p><strong>Q.1 'मैथिलीशरण गुप्त' को राष्ट्रकवि की उपाधि किसने दी थी?</strong></p>
+                    <p class="text-slate-700"><strong>उत्तर:</strong> महात्मा गांधी (परीक्षा में बार-बार पूछा जाने वाला प्रश्न)</p>
+                `
+            },
+            {
+                id: 6,
+                title: "BSc Computer Science & BCA Core Subjects PDF Bundle",
+                category: "BSc",
+                price: 109,
+                originalPrice: 259,
+                badge: "UPDATED",
+                university: "All MP Universities",
+                pages: "140 Pages PDF",
+                topics: ["C, C++, DBMS & Operating System", "Easy Programs & Output", "Important Viva & Theory Notes"],
+                sampleHtml: `
+                    <h4 class="font-bold text-base text-slate-900">📌 Computer Science Important Concept:</h4>
+                    <p><strong>Q.1 DBMS और RDBMS में प्रमुख अंतर स्पष्ट कीजिए।</strong></p>
+                    <p class="text-slate-700"><strong>Keywords:</strong> Normalization, Primary Key, Foreign Key, ACID Properties, SQL Queries।</p>
+                `
+            }
+        ];
+
+        // State Variables
+        let storeSettings = JSON.parse(localStorage.getItem('vcg_mp_settings')) || { ...defaultSettings };
+        let products = JSON.parse(localStorage.getItem('vcg_mp_products')) || [...defaultProducts];
+        let currentCategory = 'All';
+        let activePaymentProduct = null;
+        let tempEducatorImg = "";
+        let tempQrImg = "";
+
+        // Initialize Page
+        window.onload = function () {
+            applyStoreSettingsToUI();
+            renderProducts();
+            lucide.createIcons();
+        };
+
+        // Apply Brand Name, Educator Photo & Contact Info across UI
+        function applyStoreSettingsToUI() {
+            document.title = `${storeSettings.brandName} (विजय कॉलेज गाइड एमपी) - BA, BSc, BCom PDF Notes & PYQs`;
+            
+            // Navbar Brand Styling
+            const navBrand = document.getElementById('navBrandName');
+            if (storeSettings.brandName === "Vijay College Guide MP") {
+                navBrand.innerHTML = `Vijay College <span class="text-orange-400">Guide MP</span>`;
+            } else {
+                navBrand.textContent = storeSettings.brandName;
+            }
+
+            document.getElementById('heroEducatorName').textContent = storeSettings.educatorName;
+            document.getElementById('heroEducatorBio').textContent = storeSettings.educatorBio;
+            document.getElementById('heroEducatorImg').src = storeSettings.educatorImg;
+            document.getElementById('footerBrandName').textContent = storeSettings.brandName;
+            document.getElementById('copyrightBrand').textContent = `${storeSettings.brandName} (विजय कॉलेज गाइड एमपी)`;
+            document.getElementById('footerWhatsappDisplay').textContent = `WhatsApp: +${storeSettings.whatsappNumber}`;
+        }
+
+        // Category Filter Handler
+        function setCategory(category) {
+            currentCategory = category;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.cat === category) {
+                    btn.className = "cat-btn active-cat px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm bg-slate-900 text-white";
+                } else {
+                    btn.className = "cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-700 border border-slate-200 hover:border-orange-400";
+                }
+            });
+            renderProducts();
+            document.getElementById('courses-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function resetFilters() {
+            document.getElementById('searchInput').value = '';
+            setCategory('All');
+        }
+
+        // Render Course / PDF Cards
+        function renderProducts() {
+            const grid = document.getElementById('productsGrid');
+            const emptyState = document.getElementById('emptyState');
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+
+            const filtered = products.filter(item => {
+                const matchesCategory = currentCategory === 'All' || item.category === currentCategory;
+                const matchesSearch = !query ||
+                    item.title.toLowerCase().includes(query) ||
+                    item.category.toLowerCase().includes(query) ||
+                    item.topics.some(t => t.toLowerCase().includes(query));
+                return matchesCategory && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <!-- Top Navy + Saffron Course Banner (WiNNERS Batch Style) -->
+                        <div class="winners-hero-bg p-4 text-white relative">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="bg-orange-500 text-white text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-md tracking-wide">
+                                    ${item.category}
+                                </span>
+                                <span class="bg-amber-400 text-slate-950 text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-md">
+                                    ${item.badge || 'EXAM PDF'}
+                                </span>
+                            </div>
+                            <h3 class="font-extrabold text-base sm:text-lg leading-snug text-white">
+                                ${item.title}
+                            </h3>
+                            <p class="text-[11px] text-orange-300 font-medium mt-1.5 flex items-center gap-1">
+                                <i data-lucide="landmark" class="w-3.5 h-3.5 shrink-0"></i>
+                                <span>${item.university}</span>
+                            </p>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-4 space-y-3">
+                            <div class="flex items-center justify-between text-xs text-slate-500 font-semibold border-b border-slate-100 pb-2.5">
+                                <span class="flex items-center gap-1 text-slate-700">
+                                    <i data-lucide="file-check-2" class="w-4 h-4 text-orange-500"></i>
+                                    ${item.pages}
+                                </span>
+                                <span class="flex items-center gap-1 text-emerald-600">
+                                    <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+                                    WhatsApp Delivery
+                                </span>
+                            </div>
+
+                            <!-- Bullet Points -->
+                            <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700">
+                                ${item.topics.map(topic => `
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                                        <span>${topic}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Price & Action Buttons -->
+                    <div class="px-4 pb-4 pt-2 border-t border-slate-100 bg-slate-50/70">
+                        <div class="flex items-baseline justify-between mb-3">
+                            <div>
+                                <span class="text-xs text-slate-400 line-through mr-1.5">₹${item.originalPrice}</span>
+                                <span class="text-2xl font-extrabold text-slate-900">₹${item.price}</span>
+                                <span class="text-[11px] font-bold text-emerald-600 ml-1">Special Offer</span>
+                            </div>
+                            <span class="text-[11px] font-semibold text-slate-500">One-Time Fee</span>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-2">
+                            <button onclick="openSampleModal(${item.id})" class="py-2.5 px-3 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 transition">
+                                <i data-lucide="eye" class="w-4 h-4 text-orange-600"></i>
+                                <span>Sample</span>
+                            </button>
+                            <button onclick="openPaymentModal(${item.id})" class="py-2.5 px-3 rounded-xl orange-gradient hover:opacity-95 text-white text-xs sm:text-sm font-extrabold shadow-sm flex items-center justify-center gap-1.5 transition">
+                                <i data-lucide="qr-code" class="w-4 h-4"></i>
+                                <span>Buy Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            lucide.createIcons();
+        }
+
+        // ==================== PAYMENT MODAL (QR + UPI + WHATSAPP) ====================
+        function openPaymentModal(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            activePaymentProduct = product;
+
+            document.getElementById('payCourseBadge').textContent = product.category;
+            document.getElementById('payCourseTitle').textContent = product.title;
+            document.getElementById('payCourseSubtitle').textContent = product.university;
+            document.getElementById('payCoursePrice').textContent = `₹${product.price}`;
+            document.getElementById('payeeDisplayName').textContent = `Pay To: ${storeSettings.brandName}`;
+            document.getElementById('displayUpiId').textContent = storeSettings.upiId;
+
+            // Show uploaded QR Code OR dynamically generate scannable UPI QR Code with exact amount
+            const qrImg = document.getElementById('paymentQrImage');
+            if (storeSettings.customQrImg) {
+                qrImg.src = storeSettings.customQrImg;
+            } else {
+                const upiPayload = `upi://pay?pa=${encodeURIComponent(storeSettings.upiId)}&pn=${encodeURIComponent(storeSettings.brandName)}&am=${product.price}&cu=INR&tn=${encodeURIComponent(product.title)}`;
+                qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=${encodeURIComponent(upiPayload)}`;
+            }
+
+            document.getElementById('paymentModal').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function closePaymentModal() {
+            document.getElementById('paymentModal').classList.add('hidden');
+        }
+
+        function copyUpiId() {
+            const upiText = storeSettings.upiId;
+            const tempInput = document.createElement('input');
+            tempInput.value = upiText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            document.getElementById('copyBtnText').textContent = 'Copied!';
+            showToast(`UPI ID कॉपी हो गई: ${upiText}`);
+            setTimeout(() => {
+                document.getElementById('copyBtnText').textContent = 'Copy';
+            }, 2000);
+        }
+
+        function sendPaymentScreenshotOnWhatsApp() {
+            if (!activePaymentProduct) return;
+            const msg = `नमस्ते *${storeSettings.brandName}*! 🙏\nमैंने नीचे दी गई PDF के लिए पेमेंट कर दिया है:\n\n📘 *PDF नाम:* ${activePaymentProduct.title}\n📂 *कोर्स:* ${activePaymentProduct.category}\n💰 *राशि:* ₹${activePaymentProduct.price}\n\nमैं पेमेंट का स्क्रीनशॉट भेज रहा/रही हूँ। कृपया मुझे PDF भेज दें।`;
+            const cleanPhone = storeSettings.whatsappNumber.replace(/\D/g, '');
+            const url = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(msg)}`;
+            window.open(url, '_blank');
+        }
+
+        function openDirectWhatsAppHelp() {
+            const msg = `नमस्ते *${storeSettings.brandName}*! मुझे BA / BSc / BCom PDF Notes के बारे में जानकारी चाहिए।`;
+            const cleanPhone = storeSettings.whatsappNumber.replace(/\D/g, '');
+            window.open(`https://wa.me/${cleanPhone}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        // ==================== SAMPLE MODAL ====================
+        function openSampleModal(productId) {
+            const product = products.find(p => p.id === productId) || products[0];
+            if (!product) return;
+
+            document.getElementById('sampleModalTitle').textContent = `${product.title} - Free Demo`;
+            document.getElementById('sampleTagBadge').textContent = product.category;
+            document.getElementById('sampleContentArea').innerHTML = product.sampleHtml;
+            document.getElementById('samplePriceDisplay').textContent = `₹${product.price}`;
+
+            const buyBtn = document.getElementById('sampleBuyBtn');
+            buyBtn.onclick = function () {
+                closeSampleModal();
+                openPaymentModal(product.id);
+            };
+
+            document.getElementById('sampleModal').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function closeSampleModal() {
+            document.getElementById('sampleModal').classList.add('hidden');
+        }
+
+        // ==================== ADMIN PANEL MODAL ====================
+        function openAdminModal() {
+            document.getElementById('adminBrandName').value = storeSettings.brandName;
+            document.getElementById('adminEducatorName').value = storeSettings.educatorName;
+            document.getElementById('adminEducatorBio').value = storeSettings.educatorBio;
+            document.getElementById('adminWhatsapp').value = storeSettings.whatsappNumber;
+            document.getElementById('adminUpiId').value = storeSettings.upiId;
+            tempEducatorImg = "";
+            tempQrImg = "";
+
+            document.getElementById('adminModal').classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function closeAdminModal() {
+            document.getElementById('adminModal').classList.add('hidden');
+        }
+
+        function handleImageUpload(event, type) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                if (type === 'educator') {
+                    tempEducatorImg = e.target.result;
+                    showToast("फोटो चुनी गई! अब 'Save Settings' दबाएं।");
+                } else if (type === 'qr') {
+                    tempQrImg = e.target.result;
+                    showToast("QR Code चुना गया! अब 'Save Settings' दबाएं।");
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function saveAdminSettings() {
+            storeSettings.brandName = document.getElementById('adminBrandName').value.trim() || defaultSettings.brandName;
+            storeSettings.educatorName = document.getElementById('adminEducatorName').value.trim() || defaultSettings.educatorName;
+            storeSettings.educatorBio = document.getElementById('adminEducatorBio').value.trim() || defaultSettings.educatorBio;
+            storeSettings.whatsappNumber = document.getElementById('adminWhatsapp').value.trim() || defaultSettings.whatsappNumber;
+            storeSettings.upiId = document.getElementById('adminUpiId').value.trim() || defaultSettings.upiId;
+
+            if (tempEducatorImg) storeSettings.educatorImg = tempEducatorImg;
+            if (tempQrImg) storeSettings.customQrImg = tempQrImg;
+
+            localStorage.setItem('vcg_mp_settings', JSON.stringify(storeSettings));
+            applyStoreSettingsToUI();
+            closeAdminModal();
+            showToast("सभी सेटिंग्स सेव हो गई हैं!");
+        }
+
+        function addNewProduct() {
+            const title = document.getElementById('newPdfTitle').value.trim();
+            const category = document.getElementById('newPdfCategory').value;
+            const price = parseInt(document.getElementById('newPdfPrice').value, 10) || 99;
+            const topicsRaw = document.getElementById('newPdfTopics').value.trim();
+
+            if (!title) {
+                showToast("कृपया PDF का नाम लिखें!");
+                return;
+            }
+
+            const topicsList = topicsRaw
+                ? topicsRaw.split(',').map(t => t.trim()).filter(Boolean)
+                : ["Unit 1-5 Complete Notes", "Important Keywords & PYQs", "MP Universities Syllabus"];
+
+            const newItem = {
+                id: Date.now(),
+                title: title,
+                category: category,
+                price: price,
+                originalPrice: price + 150,
+                badge: "NEW PDF",
+                university: "All MP Universities",
+                pages: "120+ Pages PDF",
+                topics: topicsList,
+                sampleHtml: `
+                    <h4 class="font-bold text-base text-slate-900">📌 ${title} - Sample Preview:</h4>
+                    <p class="text-slate-700">इस PDF में परीक्षा में बार-बार पूछे जाने वाले सभी महत्वपूर्ण टॉपिक्स और कीवर्ड्स को सरल भाषा में समझाया गया है।</p>
+                `
+            };
+
+            products.unshift(newItem);
+            localStorage.setItem('vcg_mp_products', JSON.stringify(products));
+
+            document.getElementById('newPdfTitle').value = '';
+            document.getElementById('newPdfPrice').value = '';
+            document.getElementById('newPdfTopics').value = '';
+
+            renderProducts();
+            closeAdminModal();
+            showToast("नया PDF कोर्स स्टोर में जुड़ गया है!");
+        }
+
+        // Toast Helper
+        function showToast(message) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastMessage').textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
